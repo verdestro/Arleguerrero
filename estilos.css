@@ -4,7 +4,7 @@ body{
     padding:0;
 }
 p{
-    color:black;
+    color:#DEFFD1;
     font-family:Georgia, 'Times New Roman', Times, serif;
     font-size:20px;
     margin:0px 14px;
@@ -16,8 +16,10 @@ p{
     border-width:5px;
 }
 .titulo img{
-    width:80vw;
-    padding-left:9vw;
+    height:40vh;
+    width:auto;
+    display:block;
+    margin:auto;
 }
 .subtitulo{
     color:#063324;
@@ -33,17 +35,55 @@ p{
 }
 .enlaces{
     color:black;
+    margin:20px 20px;
+    border-color:black;
+    border-width:4px;
+    border-style:solid;
 
 }
-.enlaces a{
-    display:inline-block;
-    margin:20px 15px;
-    width:fit-content;
+.enlaces a:visited, .enlaces a:link{
+    display:block;
+    text-align:center;
+    margin:0px;
+    width:40vw;
     border-color:black;
-    border-width:2px 6px;
-    font-size:30px;
+    border-width:0px 6px 0px 0px;
+    font-size:25px;
     color:black;
     border-style:solid;
     background-color:yellow;
     text-decoration:none;
+    z-index:2;
+}
+.enlaces a:hover{
+    background-color:rgb(255, 222, 114);
+}
+.enlaces a:active{
+    background-color:rgb(188, 154, 0);
+}
+.enlaces p{
+    display:inline-block;
+    background-color:purple;
+    text-align:justify;
+
+    width:40vw;
+    border-color:black;
+    border-width:4px 6px 0px 0px;
+    border-style:solid;
+    margin:0px;
+    color:white;
+}
+#cap1{
+    background-image:url("./capturacap1.png");
+    background-position:center;
+    z-index:1;
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+#cap2{
+    background-image:url("./capturacap2.png");
+    background-position:center;
+    z-index:1;
+    background-repeat:no-repeat;
+    background-size:cover;
 }
